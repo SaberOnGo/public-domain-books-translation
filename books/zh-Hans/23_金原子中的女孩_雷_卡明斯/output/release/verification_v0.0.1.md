@@ -4,7 +4,7 @@
 
 雷·卡明斯（Ray Cummings）著，LifeBook 书坊 天赐 译制，Codex 协作。英文底本：[The Girl in the Golden Atom, Project Gutenberg #21094](https://www.gutenberg.org/ebooks/21094)。
 
-本记录用于核验本地成品。底本标注为美国公版，未确认全球分发权，本次公开发布不含正文、电子书附件或下载链接。
+[简体中文版 EPUB](https://github.com/word2077/public-domain-books-translation/releases/download/golden-atom-v0.0.1/golden-atom-zh-Hans-v0.0.1.epub) · [中英对照版 EPUB](https://github.com/word2077/public-domain-books-translation/releases/download/golden-atom-v0.0.1/golden-atom-zh-Hans-en-v0.0.1.epub)
 
 ## 版本核验
 
@@ -27,3 +27,11 @@
 - 第 20 章（1263）：短暂停留的口语表达。
 - 第 21 章（1409）：屋顶围合空间及卧榻的遮蔽位置。
 - 第 25 章（1630）：第四条刻线计数存在分歧，需结合星食和长短刻线说明判断。
+
+## 版本与权利说明
+
+[Project Gutenberg #21094](https://www.gutenberg.org/ebooks/21094) 标注为美国公版。美国作者雷·卡明斯的两篇故事分别于 1919、1920 年在美国发表，1922 年在伦敦合编，1923 年在纽约出版扩充版。[出版史](https://sf-encyclopedia.com/entry/cummings_ray)及 [1923 年 Harper 扫描本](https://archive.org/details/girlingoldenatom00cumm_0)支持区分早期正文与后期版本；#21094 未明示所据纸本，文字与 Harper 版高度一致。
+
+原文在美国为公版，按中国著作权法第二十三条的一般期限，作者作品的相关财产权已届满。英国对符合条件的美国来源作品适用[来源国期限比较](https://www.legislation.gov.uk/ukpga/1988/48/section/12)。未识别出本版包含英国首发、仍受保护的实质性新增表达，但未逐字排除版本差异。如有此类作者新增内容，按英国一般期限可能保护至 2027 年底。此发布不宣称全球公版。
+
+项目有权授权的译文、封面和排版等按[仓库许可](https://github.com/SaberOnGo/public-domain-books-translation/blob/main/license/LICENSE.md)采用 CC BY-NC-SA 4.0，不改变英文原文的权利状态。
